@@ -1,5 +1,16 @@
-@import "bootstrap/dist/css/bootstrap.min.css";
+html, body {
+  height: 100%; /* Ensures body takes full viewport height */
+  margin: 0;   /* Removes default body margins */
+}
 
-body{
-    background: white;
+body {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+}
+
+p{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
 }
